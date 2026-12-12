@@ -1,0 +1,34 @@
+SOLAR DATASET CLEANUP REPORT
+=============================================
+
+
+TEST
+------------------------------
+Bird-drop: Original=17, Kept=17, Removed=0
+Clean: Original=18, Kept=18, Removed=0
+Dusty: Original=16, Kept=16, Removed=0
+Electrical-damage: Original=13, Kept=13, Removed=0
+Physical-Damage: Original=15, Kept=15, Removed=0
+Snow-Covered: Original=16, Kept=16, Removed=0
+
+TRAIN
+------------------------------
+Bird-drop: Original=177, Kept=157, Removed=20
+Clean: Original=169, Kept=157, Removed=12
+Dusty: Original=162, Kept=152, Removed=10
+Electrical-damage: Original=135, Kept=114, Removed=21
+Physical-Damage: Original=132, Kept=107, Removed=25
+Snow-Covered: Original=154, Kept=144, Removed=10
+
+VAL
+------------------------------
+Bird-drop: Original=104, Kept=12, Removed=92
+Clean: Original=102, Kept=15, Removed=87
+Dusty: Original=97, Kept=17, Removed=80
+Electrical-damage: Original=77, Kept=6, Removed=71
+Physical-Damage: Original=78, Kept=4, Removed=74
+Snow-Covered: Original=92, Kept=14, Removed=78
+
+Conflicting image hashes: 2
+
+Original dataset was not modified.

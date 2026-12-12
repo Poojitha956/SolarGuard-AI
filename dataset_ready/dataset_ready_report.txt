@@ -1,0 +1,30 @@
+FINAL DATASET PREPARATION REPORT
+=============================================
+
+Bird-drop: Unique pool=141, Train=113, Validation=28
+Clean: Unique pool=168, Train=134, Validation=34
+Dusty: Unique pool=164, Train=131, Validation=33
+Electrical-damage: Unique pool=84, Train=67, Validation=17
+Physical-Damage: Unique pool=69, Train=55, Validation=14
+Snow-Covered: Unique pool=149, Train=119, Validation=30
+
+TEST SET
+------------------------------
+Bird-drop: 17
+Clean: 18
+Dusty: 16
+Electrical-damage: 13
+Physical-Damage: 15
+Snow-Covered: 16
+
+REMOVAL SUMMARY
+------------------------------
+Bird-drop: Test duplicates=21, Label conflicts=6, Other duplicates=113
+Clean: Test duplicates=20, Label conflicts=0, Other duplicates=83
+Dusty: Test duplicates=18, Label conflicts=1, Other duplicates=76
+Electrical-damage: Test duplicates=31, Label conflicts=0, Other duplicates=97
+Physical-Damage: Test duplicates=35, Label conflicts=1, Other duplicates=105
+Snow-Covered: Test duplicates=16, Label conflicts=0, Other duplicates=81
+
+Conflicting image groups: 2
+Original dataset was not modified.

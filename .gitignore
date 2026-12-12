@@ -1,0 +1,36 @@
+
+# Python virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+
+# Private environment settings
+.env
+.env.*
+!.env.example
+
+# Private databases and backups
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated application data
+backend/instance/
+backend/uploads/
+backend/reports/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Large external datasets
+external_datasets/
